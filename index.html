@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>My Projects</title>
+  <meta name="description" content="A showcase of my coding projects">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/cards.css">
+  <!-- <link rel="stylesheet" href="styles/modal.css"> Modal styles not currently used -->
+</head>
+<body>
+  
+  <header class="site-header">
+    <div class="container">
+      <h1>My Projects</h1>
+      <p class="site-description">A showcase of my coding projects</p>
+      <div class="stats">
+        <span>3 projects</span>
+        <span>1 featured</span>
+        <span>Since 2024</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <div class="filter-section">
+      <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search projects...">
+        <button id="clear-search">Clear</button>
+      </div>
+      <div class="tag-filters">
+        <button class="tag-filter active" data-tag="all">All</button>
+        <button class="tag-filter" data-tag="featured">★ featured</button><button class="tag-filter" data-tag="example">example</button><button class="tag-filter" data-tag="javascript">javascript</button><button class="tag-filter" data-tag="test">test</button><button class="tag-filter" data-tag="web">web</button>
+      </div>
+      <div class="sort-controls">
+        <label>Sort by:</label>
+        <select id="sort-select">
+          <option value="date">Date (Newest)</option>
+          <option value="date-asc">Date (Oldest)</option>
+          <option value="name">Name (A-Z)</option>
+          <option value="name-desc">Name (Z-A)</option>
+        </select>
+      </div>
+    </div>
+    
+    <div class="projects-grid" id="projects-grid">
+      
+    <div class="project-card" data-project-id="test-project" style="background-image: url('/projection-test/screenshots/amogus.png');">
+      
+      <div class="card-content">
+        <div class="card-info">
+          <h3 class="project-title">
+            <a href="https://google.com" target="_blank" rel="noopener noreferrer" class="title-link">
+              Test Project
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline; margin-left: 6px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path><polyline points="15,3 21,3 21,9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </h3>
+          <p class="project-date">November 1, 2025</p>
+          <p class="project-description">a project</p>
+        </div>
+        <div class="card-bottom">
+          <div class="project-tags"><span class="tag" data-tag="test">test</span></div>
+          
+        </div>
+      </div>
+    </div>
+    <div class="project-card" data-project-id="minimal-project">
+      
+      <div class="card-content">
+        <div class="card-info">
+          <h3 class="project-title">
+            <a href="https://example.com/minimal" target="_blank" rel="noopener noreferrer" class="title-link">
+              Minimal Project
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline; margin-left: 6px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path><polyline points="15,3 21,3 21,9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </h3>
+          <p class="project-date">February 19, 2024</p>
+          <p class="project-description">A minimal project with only required fields.</p>
+        </div>
+        <div class="card-bottom">
+          <div class="project-tags"><span class="tag" data-tag="example">example</span></div>
+          
+        </div>
+      </div>
+    </div>
+    <div class="project-card featured" data-project-id="example-project" style="background-image: url('/projection-test/images/example-thumbnail.png');">
+      
+      <div class="card-content">
+        <div class="card-info">
+          <h3 class="project-title">
+            <a href="https://example.com/project" target="_blank" rel="noopener noreferrer" class="title-link">
+              Example Project
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline; margin-left: 6px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path><polyline points="15,3 21,3 21,9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </h3>
+          <p class="project-date">January 14, 2024</p>
+          <p class="project-description">This is an example project demonstrating all available fields. Replace this with your own projects!</p>
+        </div>
+        <div class="card-bottom">
+          <div class="project-tags"><span class="tag" data-tag="web">web</span><span class="tag" data-tag="javascript">javascript</span><span class="tag" data-tag="example">example</span></div>
+          <div class="card-actions">
+            <a href="https://github.com/username/example-project" class="btn-secondary" target="_blank" rel="noopener">Source Code <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline; margin-left: 4px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path><polyline points="15,3 21,3 21,9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+    
+    <div class="no-results" id="no-results" style="display: none;">
+      <p>No projects found matching your criteria.</p>
+      <button id="clear-filters">Clear all filters</button>
+    </div>
+  </main>
+
+  <!-- Modal HTML commented out - currently not used -->
+  <!-- 
+    <div id="project-modal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 id="modal-title"></h2>
+          <button class="modal-close">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="modal-image">
+            <img id="modal-thumbnail" src="" alt="">
+          </div>
+          <div class="modal-info">
+            <p id="modal-description"></p>
+            <p class="modal-date">Created: <span id="modal-date"></span></p>
+            <div class="modal-tags" id="modal-tags"></div>
+            <div class="modal-actions">
+              <a id="modal-primary-link" href="" class="btn-primary" target="_blank" rel="noopener">View Project</a>
+              <a id="modal-source-link" href="" class="btn-secondary" target="_blank" rel="noopener" style="display: none;">Source Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="modal-navigation">
+          <button id="modal-prev" class="nav-btn">← Previous</button>
+          <button id="modal-next" class="nav-btn">Next →</button>
+        </div>
+      </div>
+    </div> -->
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Generated with ❤️ by <a href="https://github.com/quasarbright/projection" target="_blank" rel="noopener noreferrer">Projection <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline; margin-left: 4px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path><polyline points="15,3 21,3 21,9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a></p>
+    </div>
+  </footer>
+
+  <script>
+    window.PROJECTS_DATA = {
+  "projects": [
+    {
+      "id": "test-project",
+      "title": "Test Project",
+      "description": "a project",
+      "creationDate": "2025-11-02",
+      "tags": [
+        "test"
+      ],
+      "pageLink": "https://google.com",
+      "thumbnailLink": "screenshots/amogus.png"
+    },
+    {
+      "id": "minimal-project",
+      "title": "Minimal Project",
+      "description": "A minimal project with only required fields.",
+      "creationDate": "2024-02-20",
+      "tags": [
+        "example"
+      ],
+      "pageLink": "https://example.com/minimal"
+    },
+    {
+      "id": "example-project",
+      "title": "Example Project",
+      "description": "This is an example project demonstrating all available fields. Replace this with your own projects!",
+      "creationDate": "2024-01-15",
+      "tags": [
+        "web",
+        "javascript",
+        "example"
+      ],
+      "pageLink": "https://example.com/project",
+      "sourceLink": "https://github.com/username/example-project",
+      "thumbnailLink": "./images/example-thumbnail.png",
+      "featured": true
+    }
+  ],
+  "config": {
+    "title": "My Projects",
+    "description": "A showcase of my coding projects",
+    "baseUrl": "/projection-test/",
+    "itemsPerPage": 20,
+    "dynamicBackgrounds": []
+  }
+};
+  </script>
+  <script src="scripts/search.js"></script>
+  <script src="scripts/filter.js"></script>
+  <script src="scripts/modal.js"></script>
+  <script src="scripts/dynamic-background.js"></script>
+</body>
+</html>
